@@ -22,6 +22,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+### HTML 
 
 <!DOCTYPE html>
 
@@ -49,6 +50,69 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 </body>
 
 </html>
+
+ ### CSS
+ 
+ body
+ 
+ {
+ 
+    text-align:center;
+    
+    font-family:Arial, sans-serif;
+    
+    background-color:#f4f4f4;
+    
+}
+
+canvas
+
+{
+
+    border:2px solid black; 
+    
+    background-color:white;
+}
+
+### JS
+
+var canvas=document.getElementById("myCanvas");
+
+var ctx=canvas.getContext("2d");
+
+
+ctx.beginPath();
+
+ctx.arc(200,200,100,0,2*Math.PI);
+
+ctx.fillStyle="yellow";
+
+ctx.fill();
+
+ctx.stroke();
+
+
+ctx.beginPath();
+
+ctx.arc(165,170,10,0,2*Math.PI);
+
+ctx.fillStyle="black";
+
+ctx.fill();
+
+ctx.beginPath();
+
+ctx.arc(235,170,10,0,2*Math.PI);
+
+ctx.fill();
+
+ctx.beginPath();
+
+ctx.arc(200,210,50,0,Math.PI);
+
+ctx.lineWidth=3;
+
+ctx.stroke();
 
 ## OUTPUT
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/54e8a90c-2fad-41d3-8792-492c389dda92" />
